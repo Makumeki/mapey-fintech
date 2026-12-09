@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fundo: #0B1220;
+  --color-cabecalho: #101828;
+  --color-cartao: #152238;
+  --color-borda: #22314D;
+  --color-destaque: #2DD4BF;
+  --color-entrada: #22C55E;
+  --color-saida: #EF4444;
+  --color-texto: #E6EDF7;
+  --color-suave: #8A9BB8;
+
+  --color-cat-alimentacao: #F97316;
+  --color-cat-transporte: #3B82F6;
+  --color-cat-lazer: #A855F7;
+  --color-cat-compras: #EC4899;
+  --color-cat-saude: #06B6D4;
+  --color-cat-educacao: #EAB308;
+  --color-cat-contas: #94A3B8;
+  --color-cat-salario: #22C55E;
+  --color-cat-transferencia: #2DD4BF;
+}
